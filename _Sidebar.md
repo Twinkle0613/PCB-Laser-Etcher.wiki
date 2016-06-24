@@ -1,5 +1,5 @@
 #Table of Contents
-  * **Introduction**
+  **Introduction**
   * Controller Board
     * STM32F103C8T6
     * Shift Register
@@ -8,8 +8,8 @@
   * CooCox IDE
     * ST-Link
   * Peripherals 
-    *GPIO     
-    *Timer 
-    *SPI 
-    *A4988
+    * GPIO     
+    * Timer 
+    * SPI 
+    * A4988
     
