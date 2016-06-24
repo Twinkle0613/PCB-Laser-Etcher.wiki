@@ -1,5 +1,5 @@
 #Table of Contents
-  **[[Introduction]]**
+  **[[Home]]**
   * Controller Board
     * STM32F103C8T6
     * Shift Register
