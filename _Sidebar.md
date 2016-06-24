@@ -7,12 +7,14 @@
     * Stepper Motor
   * CooCox IDE
     * ST-Link
-  * Peripherals 
+  * Peripherals Configuration
     * GPIO     
     * Timer 
     * SPI 
     * A4988
-
+  * Software and Algorithm 
+    * Relative Time Link-List
+    * Interrupt FSM
 
 
 
