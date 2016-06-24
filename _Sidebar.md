@@ -1,3 +1,15 @@
 #Table of Contents
   * **Introduction**
-  * Stepper Motor Driver Controller Board
+  * Controller Board
+    * STM32F103C8T6
+    * Shift Register
+    * Stepper Motor Driver A4988
+    * Stepper Motor
+  * CooCox IDE
+    * ST-Link
+  * Peripherals 
+    *GPIO     
+    *Timer 
+    *SPI 
+    *A4988
+    
