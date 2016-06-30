@@ -47,11 +47,11 @@ int main(void)
 
     	if(TIM_GetFlagStatus(TIM2, TIM_FLAG_Update) == SET) {
             if(k++ & 0x1){
-          	  GPIO_SetBits(GPIOA, GPIO_Pin_9); // 
+          	  GPIO_SetBits(GPIOA, GPIO_Pin_9); // Output High
             }else{
-          	  GPIO_ResetBits(GPIOA, GPIO_Pin_9); // LED OFF
+          	  GPIO_ResetBits(GPIOA, GPIO_Pin_9); // Output Low 
             }
-    		TIM_ClearFlag(TIM2, TIM_FLAG_Update);
+    		TIM_ClearFlag(TIM2, TIM_FLAG_Update); // Clear the Update flag
     	}
     }
 }
