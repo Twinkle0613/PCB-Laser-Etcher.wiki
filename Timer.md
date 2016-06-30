@@ -1,4 +1,4 @@
-```
+```C
 /**
  * Timer in Counter Mode
  *
