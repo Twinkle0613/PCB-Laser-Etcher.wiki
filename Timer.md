@@ -80,5 +80,5 @@ This function included some of the function from the Standard Library of STM32F1
 
 **enableTimer()** function was create to enable the timer. you may refer timer_setting.c in PCB Laser Etcher project.
 
-**GPIO_conf()** function can be refer to GPIO_setting.c in PCB Laser Etcher pproject. 
+**GPIO_conf()** function can be refer to GPIO_setting.c in PCB Laser Etcher project. 
 
