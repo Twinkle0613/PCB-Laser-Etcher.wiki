@@ -57,7 +57,7 @@ int main(void)
 }
 ```
 
-**Timer_Conf()** function was created by myself to make the user more easy to configure the timer. The function was shown in bottom code block.
+**Timer_Conf()** function was created to make the user more easy to configure the timer. The function was shown in bottom code block.
 ```C
 void Timer_conf(TIM_TypeDef* TIMx,
                 uint16_t Prescaler,
