@@ -1,3 +1,4 @@
+```
 /**
  * Timer in Counter Mode
  *
@@ -51,3 +52,4 @@ int main(void)
     	}
     }
 }
+```
