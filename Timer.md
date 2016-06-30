@@ -57,7 +57,7 @@ int main(void)
 }
 ```
 
-**Timer_Conf()** function was created to make the user more easy to configure the timer and the program become shorter. The function was shown in bottom code block.
+**Timer_Conf()** function was created by myself to make the user more easy to configure the timer. The function was shown in bottom code block.
 ```C
 void Timer_conf(TIM_TypeDef* TIMx,
                 uint16_t Prescaler,
@@ -77,3 +77,7 @@ void Timer_conf(TIM_TypeDef* TIMx,
 }
 ```
 This function included some of the function from the Standard Library of STM32F103.
+
+**enableTimer()** function was create to enable the timer. you may refer timer_setting.c in PCB Laser Etcher project.
+**GPIO_conf()** function can be refer to GPIO_setting.c in PCB Laser Etcher pproject. 
+
