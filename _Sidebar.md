@@ -9,7 +9,7 @@
     * ST-Link
   * Peripherals Configuration
     * GPIO     
-    * Timer 
+    * [[Timer]]
     * SPI 
     * A4988
   * Software and Algorithm 
