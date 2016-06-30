@@ -56,3 +56,24 @@ int main(void)
     }
 }
 ```
+
+**Timer_Conf()** function was created to make the user more easy to configure the timer and the program become shorter. The function was shown in bottom code block.
+```C
+void Timer_conf(TIM_TypeDef* TIMx,
+                uint16_t Prescaler,
+                uint16_t CounterMode,
+                uint16_t Period,
+                uint16_t ClockDivision
+              ){
+                
+  TIM_TimeBaseInitTypeDef timer;
+  
+  timer.TIM_Prescaler = Prescaler;
+  timer.TIM_CounterMode = CounterMode;
+  timer.TIM_Period = Period;
+  timer.TIM_ClockDivision = ClockDivision;  
+
+  TIM_TimeBaseInit(TIMx,&timer);
+}
+```
+This function included some of the function from the Standard Library of STM32F103.
