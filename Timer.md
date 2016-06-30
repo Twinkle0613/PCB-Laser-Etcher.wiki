@@ -1,5 +1,7 @@
 # Timer in Counter Mode
 
+In PCB Laser Etcher project, the timer as scheduler was used to manage the time of every tasks in counter mode. Before applying in the project, I tried to write a simple program to test the function of TIM2 in stm32f103T8C6 board. I made the GPIOA pin 9 to generate a square wave continuously when once the counter reached 640 ticks that was set in CNT register.
+The code was shown as the bottom code block.
 ```C
 /**
  * Timer in Counter Mode
