@@ -1,0 +1,53 @@
+/**
+ * Timer in Counter Mode
+ *
+ * Once the counter reached 640 tick, the GPIOA pin 9 
+ * will change the state for generating a square wave.
+ *
+ */
+
+
+#include <stdint.h>
+#include "Timer_setting.h"
+#include "stm32f10x_tim.h"
+#include "stm32f10x_rcc.h"
+
+int main(void)
+{
+    int k = 1;
+    /* Enable Clock for GPIOA*/
+    RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOA,ENABLE);
+    /* Disable Clock Reset for GPIOA*/
+    RCC_APB2PeriphResetCmd(RCC_APB2Periph_GPIOA,DISABLE);
+    /* Enable Clock for TIM2*/
+    RCC_APB1PeriphClockCmd(RCC_APB1Periph_TIM2 ,ENABLE);
+    /* Disable Clock Reset for TIM2*/
+    RCC_APB1PeriphResetCmd(RCC_APB1Periph_TIM2 ,DISABLE);
+    /* Configure GPIOA
+       gpio.GPIO_Pin = GPIO_Pin_9;
+       gpio.GPIO_Speed = GPIO_Speed_50MHz;
+       gpio.GPIO_Mode = GPIO_Mode_Out_PP;
+    */
+    GPIO_conf(GPIOA,GPIO_Pin_9,GPIO_Speed_50MHz,GPIO_Mode_Out_PP);   
+    /* Configure TIM2
+      timer.TIM_Prescaler = 4;
+      timer.TIM_CounterMode = TIM_CounterMode_Up;
+      timer.TIM_Period = 640;
+      timer.TIM_ClockDivision = TIM_CKD_DIV1;  
+    */
+    Timer_conf(TIM2,4,TIM_CounterMode_Up,640,TIM_CKD_DIV1);
+    /* Enable TIM2*/
+    enableTimer(TIM2,ENABLE);
+    while(1)
+    {
+
+    	if(TIM_GetFlagStatus(TIM2, TIM_FLAG_Update) == SET) {
+            if(k++ & 0x1){
+          	  GPIO_SetBits(GPIOA, GPIO_Pin_9); // 
+            }else{
+          	  GPIO_ResetBits(GPIOA, GPIO_Pin_9); // LED OFF
+            }
+    		TIM_ClearFlag(TIM2, TIM_FLAG_Update);
+    	}
+    }
+}
