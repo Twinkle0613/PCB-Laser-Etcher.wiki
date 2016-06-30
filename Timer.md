@@ -1,3 +1,5 @@
+# Timer in Counter Mode
+
 ```C
 /**
  * Timer in Counter Mode
